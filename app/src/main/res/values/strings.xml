@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">StyleVault</string>
+    <string name="profil">Profil</string>
+    <string name="logout">Logout</string>
+    <string name="tutup">Tutup</string>
+    <string name="tambah_pakaian">Tambah Pakaian</string>
+    <string name="nama_pakaian">Nama Pakaian</string>
+    <string name="kategori">Kategori</string>
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+    <string name="edit">Edit</string>
+    <string name="hapus">Hapus</string>
+    <string name="edit_pakaian">Edit Pakaian</string>
+    <string name="ya_hapus">Ya, Hapus</string>
+    <string name="konfirmasi_hapus">Yakin ingin menghapus "%1$s"?</string>
+    <string name="error">Gagal memuat data.. Tambahkan Data.</string>
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="belum_ada_pakaian">Belum ada pakaian. Tap + untuk menambah!</string>
+    <string name="gambar">Gambar %1$s</string>
+
 </resources>
